@@ -1,13 +1,13 @@
 {
-  "indice": 0,
+  "indice": 1,
   "pendentes": [
-    {
-      "message_id": 938,
-      "apagar_em": 1798073863.6606824
-    },
     {
       "message_id": 939,
       "apagar_em": 1798076969.583056
+    },
+    {
+      "message_id": 940,
+      "apagar_em": 1798080566.2183263
     }
   ]
 }
